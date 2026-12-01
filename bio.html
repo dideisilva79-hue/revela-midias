@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Revela Achados · achadinhos</title>
+<meta name="description" content="Os achadinhos mais incríveis da internet a 1 clique. Procure o número do post e entre no grupo grátis.">
+<meta name="theme-color" content="#06162E">
+<meta property="og:title" content="Revela Achados · achadinhos">
+<meta property="og:description" content="Procure o link do post pelo número e entre no grupo VIP grátis.">
+<meta property="og:image" content="bio_logo.png">
+<link rel="icon" href="bio_logo.png">
+<link rel="apple-touch-icon" href="bio_logo.png">
+<!--
+  Página do link da bio no estilo novo "achadinhos" (01/12/2026, identidade "capa C": creme, azul-marinho, dourado).
+  Sem fontes nem scripts externos. Links de convite copiados de site/index.html e marca/links.md.
+  O Telegram usa o link nomeado "página de entrada" (+8VlH5TcxKwNkMjIx). Para medir o Instagram à parte,
+  dá para trocar pelo link "Instagram" (+OiQkRoE1NPg2OGMx).
+-->
+<style>
+  :root {
+    --creme: #F5E9D3;
+    --creme-2: #FBF4E8;
+    --navy: #06162E;
+    --navy-2: #1B2C48;
+    --ouro: #D4A853;
+    --rosa: #FF5CA0;
+    --verde: #78D696;
+    --lilas: #BA96FF;
+    --amarelo: #FFDE3C;
+    --tinta-2: #5A6170;
+    --raio: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    min-height: 100vh; min-height: 100dvh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--navy); background: var(--creme);
+    display: flex; flex-direction: column; align-items: center;
+    overflow-x: hidden;
+  }
+  .topo { width: 100%; height: 130px; background: var(--navy); position: relative; }
+  .topo::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--ouro);
+  }
+  main {
+    width: 100%; max-width: 460px; padding: 0 16px 28px;
+    display: flex; flex-direction: column; align-items: center; text-align: center;
+    margin-top: -64px; position: relative; z-index: 1;
+  }
+  .logo {
+    width: 124px; height: 124px; border-radius: 50%; object-fit: cover; background: var(--navy);
+    border: 5px solid var(--creme); box-shadow: 0 0 0 3px var(--ouro), 0 12px 28px rgba(6, 22, 46, .25);
+  }
+  h1 {
+    margin-top: 14px; font-family: "Bodoni MT", "Bodoni 72", Didot, "Playfair Display", Georgia, serif;
+    font-weight: 700; font-size: 32px; line-height: 1.05; letter-spacing: .01em;
+  }
+  .marca {
+    display: inline-block; margin-top: 8px; padding: 2px 14px; transform: rotate(-2deg);
+    background: var(--rosa); color: var(--navy); border-radius: 8px;
+    font-family: "Ink Free", "Segoe Print", "Bradley Hand", cursive; font-size: 20px; font-weight: 700;
+  }
+  .bio {
+    margin-top: 12px; font-family: "Courier New", Courier, monospace; font-weight: 700;
+    font-size: 14px; line-height: 1.5; max-width: 34ch;
+  }
+
+  .busca {
+    width: 100%; margin-top: 20px; padding: 16px; border-radius: var(--raio);
+    background: var(--navy); color: var(--creme); box-shadow: 0 8px 22px rgba(6, 22, 46, .22);
+  }
+  .busca label { display: block; font-family: "Courier New", monospace; font-weight: 700; font-size: 15px; }
+  .busca label mark { background: var(--amarelo); color: var(--navy); padding: 0 6px; border-radius: 4px; }
+  .busca .linha { display: flex; gap: 8px; margin-top: 12px; }
+  .busca input {
+    flex: 1; min-width: 0; height: 52px; padding: 0 14px; border-radius: 12px;
+    border: 2px solid var(--ouro); background: var(--creme-2); color: var(--navy);
+    font-size: 20px; font-weight: 700; letter-spacing: .08em; text-align: center;
+  }
+  .busca button {
+    flex: none; height: 52px; padding: 0 18px; border: 0; border-radius: 12px; cursor: pointer;
+    background: var(--ouro); color: var(--navy); font-size: 16px; font-weight: 800;
+  }
+  .busca .todos { display: inline-block; margin-top: 10px; color: var(--creme); font-size: 13px; }
+  .busca input:focus-visible, .busca button:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+
+  .lista { width: 100%; margin-top: 16px; display: grid; gap: 12px; }
+  .secao {
+    margin-top: 10px; font-family: "Bodoni MT", Didot, Georgia, serif; font-weight: 700; font-size: 21px;
+  }
+  .botao {
+    display: flex; align-items: center; gap: 12px;
+    width: 100%; min-height: 66px; padding: 8px 14px 8px 8px;
+    border-radius: var(--raio); background: var(--creme-2); color: var(--navy);
+    border: 2px solid var(--navy); text-decoration: none; text-align: left;
+    box-shadow: 4px 4px 0 var(--navy);
+    transition: transform .12s ease, box-shadow .12s ease;
+  }
+  .botao:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--navy); }
+  .botao:focus-visible { outline: 3px solid var(--ouro); outline-offset: 3px; }
+  @media (hover: hover) { .botao:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--navy); } }
+  .icone {
+    flex: none; width: 48px; height: 48px; border-radius: 12px;
+    display: grid; place-items: center; color: #fff;
+  }
+  .icone svg { width: 26px; height: 26px; }
+  .txt { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+  .txt strong { font-size: 15.5px; font-weight: 800; line-height: 1.25; }
+  .txt small { font-size: 12.5px; color: var(--tinta-2); }
+  .seta { flex: none; font-size: 20px; color: var(--ouro); font-weight: 800; }
+  .vip { background: var(--verde); }
+  .vip small { color: var(--navy); }
+
+  .confianca {
+    margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px;
+    font-size: 12.5px; color: var(--tinta-2);
+  }
+  .confianca span::before { content: "✓ "; color: var(--navy); font-weight: 800; }
+  footer {
+    margin-top: 22px; font-family: "Courier New", monospace; font-weight: 700;
+    font-size: 12.5px; line-height: 1.6; color: var(--navy);
+  }
+  footer small { display: block; font-family: system-ui, sans-serif; font-weight: 400; color: var(--tinta-2); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+  <div class="topo" aria-hidden="true"></div>
+  <main>
+    <img class="logo" src="bio_logo.png" alt="Revela Achados" width="124" height="124">
+    <h1>Revela Achados</h1>
+    <span class="marca">achadinhos</span>
+    <p class="bio">Os produtinhos mais INCRÍVEIS da internet a 1 clique de você 🧡</p>
+
+    <!-- Busca pelo número do post: leva para catalogo.html#NNNN (cada link do catálogo é uma seção com id = número) -->
+    <form class="busca" action="catalogo.html" onsubmit="var n=this.n.value.replace(/\D/g,'');location.href='catalogo.html'+(n?'#'+n:'');return false;">
+      <label for="n">🔎 Procurar <mark>Link NNNN</mark> do post</label>
+      <div class="linha">
+        <input id="n" name="n" inputmode="numeric" pattern="[0-9]*" maxlength="6" placeholder="Ex.: 1007" autocomplete="off">
+        <button type="submit">Ver</button>
+      </div>
+      <a class="todos" href="catalogo.html">ou ver todos os links numerados →</a>
+    </form>
+
+    <div class="lista">
+      <!-- Grupo #1 do WhatsApp. Quando lotar, troque pelo link do grupo #2. -->
+      <a class="botao vip" href="https://chat.whatsapp.com/JV9IsTRQS2SDaJvFXeCNu8" target="_blank" rel="noopener">
+        <span class="icone" style="background:#25D366" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.51.05-.99.24-3.33-.69-2.81-1.11-4.6-3.98-4.74-4.17-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.3.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.23.55.78 1.9.85 2.04.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.69-.8.87-1.08.18-.27.37-.23.62-.14.25.09 1.6.75 1.87.89.27.14.46.2.53.32.07.11.07.66-.18 1.35Z"/></svg>
+        </span>
+        <span class="txt"><strong>GRUPO VIP no WhatsApp</strong><small>achadinhos e cupons todo dia · grátis</small></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+      <a class="botao" href="https://t.me/+8VlH5TcxKwNkMjIx" target="_blank" rel="noopener">
+        <span class="icone" style="background:#229ED9" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.66 18.9 19c-.23 1.01-.83 1.26-1.68.79l-4.63-3.41-2.23 2.15c-.25.25-.45.45-.93.45l.33-4.72 8.6-7.77c.37-.33-.08-.52-.58-.19L7.15 13l-4.58-1.43c-1-.31-1.01-1 .21-1.47L20.68 3.2c.83-.31 1.56.19 1.26 1.46Z"/></svg>
+        </span>
+        <span class="txt"><strong>Grupo no Telegram</strong><small>mais ofertas por dia, mesmas promos</small></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+
+      <p class="secao">Siga a gente</p>
+      <a class="botao" href="https://www.instagram.com/revela_achados/" target="_blank" rel="noopener">
+        <span class="icone" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="txt"><strong>Instagram @revela_achados</strong><small>os MELHORES achados estão nos stories</small></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+      <a class="botao" href="https://www.tiktok.com/@revela_achados" target="_blank" rel="noopener">
+        <span class="icone" style="background:#111" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
+        </span>
+        <span class="txt"><strong>TikTok @revela_achados</strong><small>listas de achadinhos em vídeo</small></span>
+        <span class="seta" aria-hidden="true">›</span>
+      </a>
+    </div>
+
+    <div class="confianca"><span>100% grátis</span><span>Só os admins postam</span><span>Sai quando quiser</span></div>
+
+    <footer>
+      #publi · links de afiliado
+      <small>Podemos ganhar comissão, sem custo extra pra você. Preço e estoque podem mudar. © 2026 Revela Achados</small>
+    </footer>
+  </main>
+</body>
+</html>
