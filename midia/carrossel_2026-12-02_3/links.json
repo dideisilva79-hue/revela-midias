@@ -4,48 +4,56 @@
  "palavra": "SKIN",
  "produtos": [
   {
+   "codigo": "1003-1",
    "nome": "Hidrabene Protetor Solar Clareador Facial 70 FPS",
    "preco": "R$ 39,90",
    "link": "https://s.shopee.com.br/60Tb8U4qW7",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a"
   },
   {
+   "codigo": "1003-2",
    "nome": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
    "preco": "R$ 41,49",
    "link": "https://s.shopee.com.br/1BOLNbW2to",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f"
   },
   {
+   "codigo": "1003-3",
    "nome": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
    "preco": "R$ 59,97",
    "link": "https://s.shopee.com.br/8KrVum95tQ",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a"
   },
   {
+   "codigo": "1003-4",
    "nome": "Creme Hidratante Facial 5% Manteiga de Karité + 5% Glicerina + 2% Niacinamida CH-01Principia - 50g",
    "preco": "R$ 39,00",
    "link": "https://s.shopee.com.br/1W1BmDde4S",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maa1iap089dl6d"
   },
   {
+   "codigo": "1003-5",
    "nome": "Dolomita Clareadora 200g Pote mais Óleo de Rosa Mosqueta 30ml Axila, Virilha e Rosto",
    "preco": "R$ 20,89",
    "link": "https://s.shopee.com.br/3LSpxab47a",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mqlbeqvetslf88"
   },
   {
+   "codigo": "1003-6",
    "nome": "Gel Creme Hidratante Facial Antimanchas Toque Seco Vitamina C, Controla a Oleosidade e Uniformiza a Pele, Garnier, 85g",
    "preco": "R$ 34,90",
    "link": "https://s.shopee.com.br/70M8KKRVRt",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mpmmalx2jda990"
   },
   {
+   "codigo": "1003-7",
    "nome": "Principia Kit Protetor Solar PS-01 FPS 60 + PS-05 FPS 70- escolha seu tom",
    "preco": "R$ 70,19",
    "link": "https://s.shopee.com.br/9V3TJJ89ll",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mmt07g0rint06e"
   },
   {
+   "codigo": "1003-8",
    "nome": "Kit Clareador Facial Completo Hidrabene – Sabonete, Sérum Multicorretivo, Hidratante e Protetor Solar FPS 70",
    "preco": "R$ 99,90",
    "link": "https://s.shopee.com.br/6L6RXUObyg",
