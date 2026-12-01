@@ -4,48 +4,56 @@
  "palavra": "COZINHA",
  "produtos": [
   {
+   "codigo": "1013-1",
    "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
    "preco": "R$ 29,98",
    "link": "https://s.shopee.com.br/2LaIqCzJ1M",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc"
   },
   {
+   "codigo": "1013-2",
    "nome": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
    "preco": "R$ 11,80",
    "link": "https://s.shopee.com.br/50b416tcdN",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1"
   },
   {
+   "codigo": "1013-3",
    "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
    "preco": "R$ 69,00",
    "link": "https://s.shopee.com.br/4VenQBzRcs",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mmcgl3nag8au55"
   },
   {
+   "codigo": "1013-4",
    "nome": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
    "preco": "R$ 40,00",
    "link": "https://s.shopee.com.br/AAJAAbicDQ",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee"
   },
   {
+   "codigo": "1013-5",
    "nome": "Kit Marmita Pote 350ml 500ml com Tampa Freezer Microondas Fitness Marmitex Organizador",
    "preco": "R$ 21,99",
    "link": "https://s.shopee.com.br/40iWpHAYkp",
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820ls-mqxytoach9tx55"
   },
   {
+   "codigo": "1013-6",
    "nome": "Kit 3/6/9 Enrolador De Fio De Armazenamento De Cozinha Organizador De Cabo De Alimentação Fixo",
    "preco": "R$ 10,00",
    "link": "https://s.shopee.com.br/2LaIqDLNBw",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mtihwc4so0e81b"
   },
   {
+   "codigo": "1013-7",
    "nome": "Porta Temperos Profissional Giratório 9 Potes Vidro Tampa Dosadora Condimentos",
    "preco": "R$ 34,99",
    "link": "https://s.shopee.com.br/3LSq23LU7F",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mw0dftnt4v7k75"
   },
   {
+   "codigo": "1013-8",
    "nome": "Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora",
    "preco": "R$ 27,99",
    "link": "https://s.shopee.com.br/W8eeqb0w0",
