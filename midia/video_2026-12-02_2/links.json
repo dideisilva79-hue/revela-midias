@@ -1,0 +1,36 @@
+{
+ "numero": "1003",
+ "serie": "skin_viral",
+ "palavra": "SKIN",
+ "produtos": [
+  {
+   "codigo": "1003-1",
+   "nome": "Hidrabene Protetor Solar Clareador Facial 70 FPS",
+   "preco": "R$ 39,90",
+   "link": "https://s.shopee.com.br/60Tb8U4qW7",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a"
+  },
+  {
+   "codigo": "1003-2",
+   "nome": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+   "preco": "R$ 41,49",
+   "link": "https://s.shopee.com.br/1BOLNbW2to",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f"
+  },
+  {
+   "codigo": "1003-3",
+   "nome": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
+   "preco": "R$ 59,97",
+   "link": "https://s.shopee.com.br/8KrVum95tQ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a"
+  },
+  {
+   "codigo": "1003-4",
+   "nome": "Creme Hidratante Facial 5% Manteiga de Karité + 5% Glicerina + 2% Niacinamida CH-01Principia - 50g",
+   "preco": "R$ 39,00",
+   "link": "https://s.shopee.com.br/1W1BmDde4S",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maa1iap089dl6d"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-02_3"
+}
