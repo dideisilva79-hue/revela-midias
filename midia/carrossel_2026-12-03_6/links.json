@@ -1,0 +1,63 @@
+{
+ "numero": "1020",
+ "serie": "bolsas",
+ "palavra": "BOLSA",
+ "produtos": [
+  {
+   "codigo": "1020-1",
+   "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+   "preco": "R$ 109,98",
+   "link": "https://s.shopee.com.br/9V3UmvS7lU",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a"
+  },
+  {
+   "codigo": "1020-2",
+   "nome": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de Couro para Trabalho e Festa",
+   "preco": "R$ 69,98",
+   "link": "https://s.shopee.com.br/6An2onj93I",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mswgis250h6vb6"
+  },
+  {
+   "codigo": "1020-3",
+   "nome": "ROMANTIC CROWN Boisa de Ombro Feminino com Alça Ajustável, Bolsa Feminina Elegante com Couro Sintetico Preto, Presente",
+   "preco": "R$ 69,98",
+   "link": "https://s.shopee.com.br/9AQeOJbiCL",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtfzyhk5pzb7d7"
+  },
+  {
+   "codigo": "1020-4",
+   "nome": "Grande bolsa luxo mulheres pu alta capacidade ombro em corrente bolsa transversal",
+   "preco": "R$ 53,99",
+   "link": "https://s.shopee.com.br/2LaKFl6bfD",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mspdkmx2bksk43"
+  },
+  {
+   "codigo": "1020-5",
+   "nome": "TOMI MITO LIVE Bolsa Transversal Feminina Vintage Couro PU Compacta e Organizada para Uso Diário TM9176 ",
+   "preco": "R$ 64,34",
+   "link": "https://s.shopee.com.br/20xTr9CH6W",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-muvd32gtrkzq4d"
+  },
+  {
+   "codigo": "1020-6",
+   "nome": "Bolsa Feminina Transversal Matelassê Pequena com Pompom Alça Ajustável",
+   "preco": "R$ 18,99",
+   "link": "https://s.shopee.com.br/907EC0pt9a",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mt7ycjiekcud19"
+  },
+  {
+   "codigo": "1020-7",
+   "nome": "Bolsa Tote Mini Feminina Gocase Bolsos Internos Minimalista com Porta-Notebook Executiva Bolsa Para Trabalho e Faculdade",
+   "preco": "R$ 184,90",
+   "link": "https://s.shopee.com.br/6fjJPj2pNx",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meikyqrenkzma0"
+  },
+  {
+   "codigo": "1020-8",
+   "nome": "TOMI MITO Bolsa Mochila Feminina Grande De Ombro Com Alça Transversal De Couro PU TM9034",
+   "preco": "R$ 79,99",
+   "link": "https://s.shopee.com.br/AUw1ylt7Eo",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvra3msus6wy7b"
+  }
+ ]
+}
