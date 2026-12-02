@@ -1,0 +1,36 @@
+{
+ "numero": "1017",
+ "serie": "looks",
+ "palavra": "LOOK",
+ "produtos": [
+  {
+   "codigo": "1017-1",
+   "nome": "Blusa Regata Feminina do G1 ao G5 Regata PLUS SIZE DUNA TOP",
+   "preco": "R$ 23,99",
+   "link": "https://s.shopee.com.br/9AQeO9XQs6",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mmqva92gkirr28"
+  },
+  {
+   "codigo": "1017-2",
+   "nome": "Vestido mais vendido tecido confortavel Envio Rápido com Laço casual Mid fenda lateral moda feminina verão",
+   "preco": "R$ 31,99",
+   "link": "https://s.shopee.com.br/1gKdSN3u2J",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m6-mw1rm6nyl3pcfb"
+  },
+  {
+   "codigo": "1017-3",
+   "nome": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
+   "preco": "R$ 28,99",
+   "link": "https://s.shopee.com.br/9AQeO9gER0",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16"
+  },
+  {
+   "codigo": "1017-4",
+   "nome": "Camiseta/Blusa feminina moda fashion tecido duna com elástico Moda 2026",
+   "preco": "R$ 35,96",
+   "link": "https://s.shopee.com.br/2LaKFbAZow",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm114w01dt6a"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-03_3"
+}
