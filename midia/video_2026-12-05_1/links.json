@@ -1,0 +1,36 @@
+{
+ "numero": "1029",
+ "serie": "makes",
+ "palavra": "MAKE",
+ "produtos": [
+  {
+   "codigo": "1029-1",
+   "nome": "Kit Ate 14 Pinceis De Maquiagem Profissional Pincel De Maquiagem Alta Qualidade Criar Base sem Falhas",
+   "preco": "R$ 16,99",
+   "link": "https://s.shopee.com.br/3LSrWx50kq",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwo-mc4ahmwbffse1a"
+  },
+  {
+   "codigo": "1029-2",
+   "nome": "Batom Liquido Matte Hannah Beauty Todas as Cores Alta Pigmentação Não Transfere Longa Duração Aveludado Vegano",
+   "preco": "R$ 16,05",
+   "link": "https://s.shopee.com.br/5AuViK21Fu",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mejaw4pz591cea"
+  },
+  {
+   "codigo": "1029-3",
+   "nome": "Batons de Batom Líquido Ruby Rose Glass 8 Cores Matte Aveludado com Vitamina E Hidratante Longa Duração",
+   "preco": "R$ 10,99",
+   "link": "https://s.shopee.com.br/3B9RKeE24t",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820l4-mv8xkyq8ijnl14"
+  },
+  {
+   "codigo": "1029-4",
+   "nome": "Paleta de Maquiagem LOVÉ RAIN com Sombras Coloridas, Tons para o Rosto, Espelho e Aplicadores",
+   "preco": "R$ 44,99",
+   "link": "https://s.shopee.com.br/4LLOinDzUY",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtodwvxd3vnm4d"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-05_1"
+}
