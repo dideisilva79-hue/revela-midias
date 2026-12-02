@@ -1,0 +1,63 @@
+{
+ "numero": "1024",
+ "serie": "minis_bolsa",
+ "palavra": "MINIS",
+ "produtos": [
+  {
+   "codigo": "1024-1",
+   "nome": "Kit Viagem 11 Peças Frascos para Shampoo, Creme e Sabonete Líquido com Estojo Transparente",
+   "preco": "R$ 17,99",
+   "link": "https://s.shopee.com.br/60TcfBr7GJ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mv787oplg7pda0"
+  },
+  {
+   "codigo": "1024-2",
+   "nome": "Kit 10/11 Frascos De viagem Shampoo/Creme/Sabonete liquido Multiuso",
+   "preco": "R$ 16,88",
+   "link": "https://s.shopee.com.br/70M9r1rmF9",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4mmgpwqvrghb8"
+  },
+  {
+   "codigo": "1024-3",
+   "nome": "Kit 11 Frascos Porta Shampoo/ Cremes/ Plastico Para Viagem -S1",
+   "preco": "R$ 18,99",
+   "link": "https://s.shopee.com.br/70M9r1wB2i",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtd8k35uhx4w5b"
+  },
+  {
+   "codigo": "1024-4",
+   "nome": "Frascos Pet 100ml Com Válvula Pump Sabonete Transparente , Creme , Álcool em Gel - Kit 30 Unidades",
+   "preco": "R$ 69,26",
+   "link": "https://s.shopee.com.br/5qACSt51CD",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdopr1reo1ixf2"
+  },
+  {
+   "codigo": "1024-5",
+   "nome": "Espelho de Maquiagem Dobrável Retrô com Case em Couro PU - Portátil para Bolsa e Viagens, 3 Tamanhos",
+   "preco": "R$ 14,90",
+   "link": "https://s.shopee.com.br/5VXM4HAY6H",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mghq99w0atj95f"
+  },
+  {
+   "codigo": "1024-6",
+   "nome": "Frasco Borrifador Pequeno para Bolsa Spray Multiuso 60ml / 100ml",
+   "preco": "R$ 11,50",
+   "link": "https://s.shopee.com.br/6q2jejA0iQ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mojxevlldxj932"
+  },
+  {
+   "codigo": "1024-7",
+   "nome": "Kit 4 Frasco De Cosmetico 90ml Silicone Para Viagem Portatil Shampoo Creme Loçao Sabonete",
+   "preco": "R$ 24,90",
+   "link": "https://s.shopee.com.br/3g5hsuQSyN",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mnurdbljkm4g4b"
+  },
+  {
+   "codigo": "1024-8",
+   "nome": "Kit com 3, 6 ou 9 unidades Frasco Borrifador Spray 60ml",
+   "preco": "R$ 9,98",
+   "link": "https://s.shopee.com.br/6fjJSQJJ6B",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pm-mp15bya14du55b"
+  }
+ ]
+}
