@@ -1,0 +1,36 @@
+{
+ "numero": "1031",
+ "serie": "faxina",
+ "palavra": "FAXINA",
+ "produtos": [
+  {
+   "codigo": "1031-1",
+   "nome": "Escova de Limpeza de Cozinha 2 em 1 com Dispenser de Sabão Lava Louça e Panelas Sem Esforço",
+   "preco": "R$ 10,00",
+   "link": "https://s.shopee.com.br/7Afa679WLr",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mr7oaqamszd17b"
+  },
+  {
+   "codigo": "1031-2",
+   "nome": "Escova Removedor de Pelos Cachorro Gatos  Multifuncional Roupas Remoção De Pó DT9461",
+   "preco": "R$ 13,99",
+   "link": "https://s.shopee.com.br/BVplFeZId",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262l-mlpeajfmw5xk68"
+  },
+  {
+   "codigo": "1031-3",
+   "nome": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
+   "preco": "R$ 15,99",
+   "link": "https://s.shopee.com.br/LpFxYiTIQ",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b"
+  },
+  {
+   "codigo": "1031-4",
+   "nome": "Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular",
+   "preco": "R$ 57,99",
+   "link": "https://s.shopee.com.br/3B9RKlc5Jk",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-05_3"
+}
