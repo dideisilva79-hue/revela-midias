@@ -1,0 +1,36 @@
+{
+ "numero": "1022",
+ "serie": "cozinha_rica",
+ "palavra": "COZINHA",
+ "produtos": [
+  {
+   "codigo": "1022-1",
+   "nome": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth",
+   "preco": "R$ 79,40",
+   "link": "https://s.shopee.com.br/7pvGqRMZ6P",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068"
+  },
+  {
+   "codigo": "1022-2",
+   "nome": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
+   "preco": "R$ 30,98",
+   "link": "https://s.shopee.com.br/1qe3hPnsKT",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07"
+  },
+  {
+   "codigo": "1022-3",
+   "nome": "Jogo de Panelas Antiaderente, Kit com 8, 10 ou 11 Peças - Com Tampas de Vidro e Utensílios",
+   "preco": "R$ 161,99",
+   "link": "https://s.shopee.com.br/8VAxdfStaa",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mujvrmjno8hu6b"
+  },
+  {
+   "codigo": "1022-4",
+   "nome": "Pote Porta Temperos Porta Condimentos com 4 conchas. Organizador com 4 divisórias",
+   "preco": "R$ 13,89",
+   "link": "https://s.shopee.com.br/8fUNpyWWWR",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcwe3of1dedd78"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-04_1"
+}
