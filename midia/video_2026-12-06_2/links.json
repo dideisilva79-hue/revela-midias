@@ -1,35 +1,35 @@
 {
- "numero": "1038",
+ "numero": "1054",
  "serie": "bolsas",
  "palavra": "BOLSA",
  "produtos": [
   {
-   "codigo": "1038-1",
+   "codigo": "1054-1",
    "nome": "Bolsa Femina Vega Metal Metalizado Com Alca De Mao E Alca De Ombro",
-   "preco": "R$ 37,91",
-   "link": "https://s.shopee.com.br/8fUQBtGEXN",
+   "preco": "R$ 37,61",
+   "link": "https://s.shopee.com.br/3qPENvghHB",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxp-mc2osbu7c7nk3d"
   },
   {
-   "codigo": "1038-2",
+   "codigo": "1054-2",
    "nome": "Bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1",
-   "preco": "R$ 37,55",
-   "link": "https://s.shopee.com.br/gS8fBpQrV",
+   "preco": "R$ 37,24",
+   "link": "https://s.shopee.com.br/50bBm4geg4",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdv7hzppnnk03d"
   },
   {
-   "codigo": "1038-3",
-   "nome": "Bolsa de Praia Feminina Alça de Corda Elegante Grande e Resistente",
-   "preco": "R$ 31,68",
-   "link": "https://s.shopee.com.br/AKceAxJ21C",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me8bszdf5pmoee"
-  },
-  {
-   "codigo": "1038-4",
+   "codigo": "1054-3",
    "nome": "Sacola PVC transparente com alça Presentes 40/50 PCS Bolsa De Lembrança De Aniversário infantil natal Dia dos Namorados",
    "preco": "R$ 54,99",
-   "link": "https://s.shopee.com.br/2BGwRwseui",
+   "link": "https://s.shopee.com.br/7VIWkfbwxr",
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mrch72exg0li89"
+  },
+  {
+   "codigo": "1054-4",
+   "nome": "Bolsa de Praia Feminina Alça de Corda Elegante Grande e Resistente",
+   "preco": "R$ 30,99",
+   "link": "https://s.shopee.com.br/7AfgM3hggL",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me8bszdf5pmoee"
   }
  ],
  "carrossel": "carrossel_2026-12-06_3"
