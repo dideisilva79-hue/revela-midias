@@ -1,0 +1,36 @@
+{
+ "numero": "1067",
+ "serie": "vestidos",
+ "palavra": "VESTIDO",
+ "produtos": [
+  {
+   "codigo": "1067-1",
+   "nome": "Vestido Feminino Midi Rodado Evangélico Detalhes de Botão Blazer Fake Casual Elegante Manga Bufante Malha Canelada",
+   "preco": "R$ 55,00",
+   "link": "https://s.shopee.com.br/6L6ccIV16C",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjssnlzv2ux282"
+  },
+  {
+   "codigo": "1067-2",
+   "nome": "Vestido Feminino Curto Estampado Com Alça De Regulagem e Elastex",
+   "preco": "R$ 38,99",
+   "link": "https://s.shopee.com.br/2Vtu3FnfME",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mttxy5gumlflba"
+  },
+  {
+   "codigo": "1067-3",
+   "nome": "Vestido Longo em Laise Premium Feminino Elegante Decote V Rodado Moda Evangélica",
+   "preco": "R$ 59,90",
+   "link": "https://s.shopee.com.br/30qAeAqdx2",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-muw88gp40ohv57"
+  },
+  {
+   "codigo": "1067-4",
+   "nome": "Vestido Feminina longo midi em linho com Forro zíper nas Costas Elegante com Fenda Lateral",
+   "preco": "R$ 59,90",
+   "link": "https://s.shopee.com.br/BVzGy5pTC",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mrewv0n96ubo88"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-08_1"
+}
