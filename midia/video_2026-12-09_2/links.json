@@ -1,0 +1,36 @@
+{
+ "numero": "1074",
+ "serie": "cabelo",
+ "palavra": "CABELO",
+ "produtos": [
+  {
+   "codigo": "1074-1",
+   "nome": "Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicionador Litrão Salon Line",
+   "preco": "R$ 49,25",
+   "link": "https://s.shopee.com.br/4B29aWwQm9",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mq80n6l4qkub32"
+  },
+  {
+   "codigo": "1074-2",
+   "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
+   "preco": "R$ 149,49",
+   "link": "https://s.shopee.com.br/60TnltpWMk",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9"
+  },
+  {
+   "codigo": "1074-3",
+   "nome": "Kit Progressiva Kaissara Beauty – Liso Imediato + Máscara Collagen Hair + Shampoo e Condicionador Pós-Progressiva",
+   "preco": "R$ 49,90",
+   "link": "https://s.shopee.com.br/7fc1kxnVTG",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mrhlb8xkxr7q9a"
+  },
+  {
+   "codigo": "1074-4",
+   "nome": "Escova Secadora Britânia Cerâmica 1300W Infrared BEC07R",
+   "preco": "R$ 116,27",
+   "link": "https://s.shopee.com.br/5fqxNHzWJG",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-09_2"
+}
