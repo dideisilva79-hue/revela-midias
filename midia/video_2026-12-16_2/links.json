@@ -1,0 +1,36 @@
+{
+ "numero": "1080",
+ "serie": "cozinha_rica",
+ "palavra": "COZINHA",
+ "produtos": [
+  {
+   "codigo": "1080-1",
+   "nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+   "preco": "R$ 29,98",
+   "link": "https://s.shopee.com.br/1gKziajUxK",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc"
+  },
+  {
+   "codigo": "1080-2",
+   "nome": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
+   "preco": "R$ 11,80",
+   "link": "https://s.shopee.com.br/5fr8TwYfat",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1"
+  },
+  {
+   "codigo": "1080-3",
+   "nome": "Kit Marmita Pote 350ml 500ml com Tampa Freezer Microondas Fitness Marmitex Organizador",
+   "preco": "R$ 21,99",
+   "link": "https://s.shopee.com.br/50bRgifbjG",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820ls-mqxytoach9tx55"
+  },
+  {
+   "codigo": "1080-4",
+   "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
+   "preco": "R$ 69,00",
+   "link": "https://s.shopee.com.br/4fybI6lLRw",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mmcgl3nag8au55"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-16_3"
+}
