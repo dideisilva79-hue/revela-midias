@@ -1,0 +1,36 @@
+{
+ "numero": "1087",
+ "serie": "cabelo",
+ "palavra": "CABELO",
+ "produtos": [
+  {
+   "codigo": "1087-1",
+   "nome": "Kit SOS Cachos Coco Profundo Shampoo e Condicionador Litrão Salon Line",
+   "preco": "R$ 52,72",
+   "link": "https://s.shopee.com.br/A009Licq5G",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-msbwmmolzx8m23"
+  },
+  {
+   "codigo": "1087-2",
+   "nome": "Máscara Óleo Argan Pós Progressiva 500g Maycrene Ouro Marroquino Hidratação Profunda Cabelos Brilho",
+   "preco": "R$ 26,90",
+   "link": "https://s.shopee.com.br/3qPW0O4N6l",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-muzaoypvhdz726"
+  },
+  {
+   "codigo": "1087-3",
+   "nome": "GOKOCO Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade Dupla voltagem 110V-240V",
+   "preco": "R$ 465,00",
+   "link": "https://s.shopee.com.br/3LTFPTB9fl",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead"
+  },
+  {
+   "codigo": "1087-4",
+   "nome": "Máscara de hidratação Intensa SOS Cachos Kids Hidratação Salon Line 500g",
+   "preco": "R$ 20,46",
+   "link": "https://s.shopee.com.br/907c9stV7D",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rb-moiegy96d5or36"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-17_3"
+}
