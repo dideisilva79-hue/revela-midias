@@ -1,0 +1,36 @@
+{
+ "numero": "1093",
+ "serie": "bolsas",
+ "palavra": "BOLSA",
+ "produtos": [
+  {
+   "codigo": "1093-1",
+   "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+   "preco": "R$ 109,99",
+   "link": "https://s.shopee.com.br/6fjiravKdZ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a"
+  },
+  {
+   "codigo": "1093-2",
+   "nome": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de Couro para Trabalho e Festa",
+   "preco": "R$ 69,99",
+   "link": "https://s.shopee.com.br/4qI4gE6mPJ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5"
+  },
+  {
+   "codigo": "1093-3",
+   "nome": "ROMANTIC CROWN Boisa de Ombro Feminino com Alça Ajustável, Bolsa Feminina Elegante com Couro Sintetico Preto, Presente",
+   "preco": "R$ 69,99",
+   "link": "https://s.shopee.com.br/80F6S2ydwV",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtfzyhk5pzb7d7"
+  },
+  {
+   "codigo": "1093-4",
+   "nome": "Grande bolsa luxo mulheres pu alta capacidade ombro em corrente bolsa transversal",
+   "preco": "R$ 58,99",
+   "link": "https://s.shopee.com.br/8poDRZzs0C",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mspdkmx2bksk43"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-18_3"
+}
