@@ -1,0 +1,63 @@
+{
+ "numero": "1099",
+ "serie": "skin_viral",
+ "palavra": "SKIN",
+ "produtos": [
+  {
+   "codigo": "1099-1",
+   "nome": "Protetor Solar Facial Hidrabene FPS 70 Toque Seco - 50g",
+   "preco": "R$ 29,90",
+   "link": "https://s.shopee.com.br/7VIrRxl4zI",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mvp0dwbgkl4we0"
+  },
+  {
+   "codigo": "1099-2",
+   "nome": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+   "preco": "R$ 33,52",
+   "link": "https://s.shopee.com.br/6L6u3opNrd",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f"
+  },
+  {
+   "codigo": "1099-3",
+   "nome": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
+   "preco": "R$ 79,90",
+   "link": "https://s.shopee.com.br/3g68sv44Z5",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80"
+  },
+  {
+   "codigo": "1099-4",
+   "nome": "Hidratante Facial Antiacne Toque Seco com Ácido Salicílico, Reduz Imperfeições e Controla a Oleosidade, Garnier, 85g",
+   "preco": "R$ 34,90",
+   "link": "https://s.shopee.com.br/30qS5hB0hL",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrvvfk1zwtfqc8"
+  },
+  {
+   "codigo": "1099-5",
+   "nome": "Hidrabene Sérum Facial GHK-Cu Peptídeo de Cobre – Firmeza e Densidade 700 Nano Peptídeos",
+   "preco": "R$ 79,90",
+   "link": "https://s.shopee.com.br/3qPZ5EC6Hf",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mul5tmdl5eyob2"
+  },
+  {
+   "codigo": "1099-6",
+   "nome": "Gel Creme Hidratante Facial Hialurônico Toque Seco com Ácido Hialurônico e Niacinamida, Peles Mistas e Oleosas, 85g",
+   "preco": "R$ 34,90",
+   "link": "https://s.shopee.com.br/60U3fD8OB0",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mrros4ns1zwlb4"
+  },
+  {
+   "codigo": "1099-7",
+   "nome": "Principia Kit Limpeza e Hidratação Dia a Dia c/ Gel de Limpeza GL-02 + Creme Hidratante CH-01",
+   "preco": "R$ 77,59",
+   "link": "https://s.shopee.com.br/5LEMrzFG3C",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfio66cktblx93"
+  },
+  {
+   "codigo": "1099-8",
+   "nome": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
+   "preco": "R$ 199,90",
+   "link": "https://s.shopee.com.br/5VXn4IIbvO",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921"
+  }
+ ]
+}
