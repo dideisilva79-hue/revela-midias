@@ -1,0 +1,63 @@
+{
+ "numero": "1102",
+ "serie": "cabelo",
+ "palavra": "CABELO",
+ "produtos": [
+  {
+   "codigo": "1102-1",
+   "nome": "Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Válvula (4 produtos)",
+   "preco": "R$ 329,00",
+   "link": "https://s.shopee.com.br/9fNM23E0Mn",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx0-m15pe0s36kro6c"
+  },
+  {
+   "codigo": "1102-2",
+   "nome": "Kit Shampoo e Condicionador Hidra Kids Cachinhos 300ml",
+   "preco": "R$ 19,22",
+   "link": "https://s.shopee.com.br/1LiE6jneDv",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-muxnddxzkrnlc5"
+  },
+  {
+   "codigo": "1102-3",
+   "nome": "secador de cabelo escova de ar quente 5 em 1 modelador de cabelo 110v ou 220v",
+   "preco": "R$ 109,00",
+   "link": "https://s.shopee.com.br/1LiE6js30N",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mq2h97q5erk2f7"
+  },
+  {
+   "codigo": "1102-4",
+   "nome": "GOKOCO Escova Secadora 7 Em 1 GD032 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade  Para Alisar Enrolar",
+   "preco": "R$ 589,00",
+   "link": "https://s.shopee.com.br/4B2PTwlf3f",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msbaticu1ix02e"
+  },
+  {
+   "codigo": "1102-5",
+   "nome": "Kit Shampoo + Condicionador + Máscara + Ativador de Cachos + Creme de Pentear SOS Cachos Kids Hidratação",
+   "preco": "R$ 77,60",
+   "link": "https://s.shopee.com.br/9KkVdRWsC6",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzueege6fwgeb"
+  },
+  {
+   "codigo": "1102-6",
+   "nome": "Escova Secadora Philco Soft Advance 1300W Bivolt 4 em 1 PES14",
+   "preco": "R$ 177,39",
+   "link": "https://s.shopee.com.br/gSXJW8CHr",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ap-mw7bnpgf01sbee"
+  },
+  {
+   "codigo": "1102-7",
+   "nome": "Escova Secadora 3 em 1 1500W Profissional | Seca Alisa Modela Cabelos Escova Quente Secador",
+   "preco": "R$ 92,99",
+   "link": "https://s.shopee.com.br/5VXn4OuCFm",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mtc60t826rr77c"
+  },
+  {
+   "codigo": "1102-8",
+   "nome": "Escova Secadora Britânia Bec07r  Cabo Giratório 1300w Bivolt",
+   "preco": "R$ 112,90",
+   "link": "https://s.shopee.com.br/4VfFsZ1zUZ",
+   "imagem": "https://cf.shopee.com.br/file/fbfc3d064310fe94278789339ff326d9"
+  }
+ ]
+}
