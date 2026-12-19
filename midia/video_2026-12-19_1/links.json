@@ -1,0 +1,36 @@
+{
+ "numero": "1098",
+ "serie": "minis_bolsa",
+ "palavra": "MINIS",
+ "produtos": [
+  {
+   "codigo": "1098-1",
+   "nome": "Kit Viagem 11 Peças Frascos para Shampoo, Creme e Sabonete Líquido com Estojo Transparente",
+   "preco": "R$ 17,99",
+   "link": "https://s.shopee.com.br/W9772Q3tZ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mv787oplg7pda0"
+  },
+  {
+   "codigo": "1098-2",
+   "nome": "Espelho de Bolsa para Maquiagem Dobrável com Mini Pente Integrado Higiênico Prático",
+   "preco": "R$ 8,99",
+   "link": "https://s.shopee.com.br/2VuBUiNBvp",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mscj0ejvn5sac3"
+  },
+  {
+   "codigo": "1098-3",
+   "nome": "Frascos Pet 100ml Com Válvula Pump Sabonete Transparente , Creme , Álcool em Gel - Kit 30 Unidades",
+   "preco": "R$ 69,26",
+   "link": "https://s.shopee.com.br/8poF2M3Y75",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdopr1reo1ixf2"
+  },
+  {
+   "codigo": "1098-4",
+   "nome": "Espelho de Maquiagem Dobrável Retrô com Case em Couro PU - Portátil para Bolsa e Viagens, 3 Tamanhos",
+   "preco": "R$ 14,90",
+   "link": "https://s.shopee.com.br/7pvhqWBLNQ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mghq99w0atj95f"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-19_1"
+}
