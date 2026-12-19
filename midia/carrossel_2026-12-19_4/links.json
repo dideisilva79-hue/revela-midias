@@ -1,0 +1,63 @@
+{
+ "numero": "1101",
+ "serie": "makes",
+ "palavra": "MAKE",
+ "produtos": [
+  {
+   "codigo": "1101-1",
+   "nome": "Batom Liquido Lip Matte - Latika (ESCOLHA SUA COR)",
+   "preco": "R$ 22,90",
+   "link": "https://s.shopee.com.br/AAJccw46sS",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lkgp56auh0fb5c"
+  },
+  {
+   "codigo": "1101-2",
+   "nome": "Maleta de Maquiagem Love Rain Completa com Paleta de Sombras, Blush, Batons e Pincéis",
+   "preco": "R$ 88,19",
+   "link": "https://s.shopee.com.br/7pvhqeHFs6",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mwkmve96i1vkcb"
+  },
+  {
+   "codigo": "1101-3",
+   "nome": "Batom Líquido Lip Matte - Latika (ESCOLHA A SUA COR)",
+   "preco": "R$ 22,90",
+   "link": "https://s.shopee.com.br/60U3fHShdV",
+   "imagem": "https://cf.shopee.com.br/file/5708b0115178fc95a7d8c3567702c6aa"
+  },
+  {
+   "codigo": "1101-4",
+   "nome": "Paleta de Maquiagem 3 em 1 Sombras Blush e Pó Compacto Kit Completo com Pincéis e Esponja Portátil Viagem",
+   "preco": "R$ 49,60",
+   "link": "https://s.shopee.com.br/5AuwfkaH7a",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259x-mrjzjjh924g09a"
+  },
+  {
+   "codigo": "1101-5",
+   "nome": "Paleta Sombras Lové Rain Glass Mirror Shade 18 Cores Alta Pigmentação Fixação Make Profissional Full HB-91159",
+   "preco": "R$ 32,66",
+   "link": "https://s.shopee.com.br/7VIrS2VrR3",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mrvpb0x7xatg9d"
+  },
+  {
+   "codigo": "1101-6",
+   "nome": "Paleta De Sombras Linha Blow By Ruby Rose Textura Aveludada",
+   "preco": "R$ 54,89",
+   "link": "https://s.shopee.com.br/8VBOdsVyL7",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-msaly71lse8812"
+  },
+  {
+   "codigo": "1101-7",
+   "nome": "Batom Matte Preto Góticol Zen Lovers",
+   "preco": "R$ 12,90",
+   "link": "https://s.shopee.com.br/2qX1tSwHwc",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mtaan4m9y2v5d2"
+  },
+  {
+   "codigo": "1101-8",
+   "nome": "Batom Matte Lipstick Longa Duração 5 Cores Ana Hickmann",
+   "preco": "R$ 29,90",
+   "link": "https://s.shopee.com.br/7VIrS2j3nS",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mosdh4l22j9c2c"
+  }
+ ]
+}
