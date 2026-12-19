@@ -1,0 +1,36 @@
+{
+ "numero": "1100",
+ "serie": "coreanos",
+ "palavra": "COREANOS",
+ "produtos": [
+  {
+   "codigo": "1100-1",
+   "nome": "Base Stick Dupla à Prova D’água Coreana Cobertura Alta e Duradoura, com Pincel Integrado e Efeito Suave Antissuor",
+   "preco": "R$ 36,99",
+   "link": "https://s.shopee.com.br/115Ni3HofJ",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl667lecd8x27"
+  },
+  {
+   "codigo": "1100-2",
+   "nome": "Coreano anti-Envelhecimento retinol Rugas Produtos De Cuidados Com A Pele Linhas Finas Hidratante Creme Presente",
+   "preco": "R$ 29,99",
+   "link": "https://s.shopee.com.br/8poF2RsKHK",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl667leayoh82"
+  },
+  {
+   "codigo": "1100-3",
+   "nome": "Sérum Facial PDRN Renovação e Firmeza Booster Coreano Shot PDRN com 700 Peptídeos Bioativos",
+   "preco": "R$ 79,90",
+   "link": "https://s.shopee.com.br/30qS5jIWK9",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mruiu80arpjbf2"
+  },
+  {
+   "codigo": "1100-4",
+   "nome": "Kit Retinol Creme + Sérum Facial Anti-Envelhecimento Coreano Hidratante Anti-idade para Rosto Firmeza Lapace",
+   "preco": "R$ 38,54",
+   "link": "https://s.shopee.com.br/AAJcctrEoJ",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mrfbxsxhihvm15"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-19_3"
+}
