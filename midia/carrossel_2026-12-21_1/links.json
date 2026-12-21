@@ -1,0 +1,63 @@
+{
+ "numero": "1112",
+ "serie": "vestidos",
+ "palavra": "VESTIDO",
+ "produtos": [
+  {
+   "codigo": "1112-1",
+   "nome": "Vestido Midi Linho Feminino Elegante Casual Alfaiataria Bolsos Laterais Atemporal",
+   "preco": "R$ 73,99",
+   "link": "https://s.shopee.com.br/8VBRpTouCV",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mnn3ubx5q1og78"
+  },
+  {
+   "codigo": "1112-2",
+   "nome": "Vestido Midi Feminino Suede Casual Elegante Soltinho Básico Assimétrico",
+   "preco": "R$ 78,64",
+   "link": "https://s.shopee.com.br/2gDeslFVpg",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mpgmky1h96v7ff"
+  },
+  {
+   "codigo": "1112-3",
+   "nome": "Vestido Feminino Midi  Malha Suplex  Fenda Sem Bojo Alcinha Moda Camponesa Dia a Dia Confortavel",
+   "preco": "R$ 47,52",
+   "link": "https://s.shopee.com.br/60U6qt6oHA",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-muywfkw4gu0z79"
+  },
+  {
+   "codigo": "1112-4",
+   "nome": "Vestido Feminino Sem Manga Midi Elegante Soltinho Casual Festa Linho Premium",
+   "preco": "R$ 69,79",
+   "link": "https://s.shopee.com.br/3B9vTgML7f",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0fo1qpn9c316"
+  },
+  {
+   "codigo": "1112-5",
+   "nome": "Vestido Feminino Plus Size G1,G2,G3 Longo Canelado Tubinho Justo Bicolor Regata Costas Nuas Com Fenda e Botões Laterais",
+   "preco": "R$ 59,98",
+   "link": "https://s.shopee.com.br/6VQNRoEBeR",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtduje04xjb530"
+  },
+  {
+   "codigo": "1112-6",
+   "nome": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura Casamento Modelo Princesa",
+   "preco": "R$ 67,00",
+   "link": "https://s.shopee.com.br/1qeXtEaDNv",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mljcrchw0pad24"
+  },
+  {
+   "codigo": "1112-7",
+   "nome": "Vestido Curto Feminino Liso Malha Fria Bolso Elegante Casaul Moda Verão 3RD SD1288",
+   "preco": "R$ 39,99",
+   "link": "https://s.shopee.com.br/3g6C4bXly2",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrlipvv5unlz3a"
+  },
+  {
+   "codigo": "1112-8",
+   "nome": "Vestido Feminino Curto Estampado Floral Y Liso - Conforto e Estilo com Alças Ajustáveis MODA VERAO 2026  blogueira NATAL",
+   "preco": "R$ 33,60",
+   "link": "https://s.shopee.com.br/4VfJ48YWEV",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mucwwmjhxdkz12"
+  }
+ ]
+}
