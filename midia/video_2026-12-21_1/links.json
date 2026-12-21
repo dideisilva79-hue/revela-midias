@@ -1,0 +1,36 @@
+{
+ "numero": "1112",
+ "serie": "vestidos",
+ "palavra": "VESTIDO",
+ "produtos": [
+  {
+   "codigo": "1112-1",
+   "nome": "Vestido Midi Linho Feminino Elegante Casual Alfaiataria Bolsos Laterais Atemporal",
+   "preco": "R$ 73,99",
+   "link": "https://s.shopee.com.br/8VBRpTouCV",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mnn3ubx5q1og78"
+  },
+  {
+   "codigo": "1112-2",
+   "nome": "Vestido Midi Feminino Suede Casual Elegante Soltinho Básico Assimétrico",
+   "preco": "R$ 78,64",
+   "link": "https://s.shopee.com.br/2gDeslFVpg",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mpgmky1h96v7ff"
+  },
+  {
+   "codigo": "1112-4",
+   "nome": "Vestido Feminino Sem Manga Midi Elegante Soltinho Casual Festa Linho Premium",
+   "preco": "R$ 69,79",
+   "link": "https://s.shopee.com.br/3B9vTgML7f",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0fo1qpn9c316"
+  },
+  {
+   "codigo": "1112-5",
+   "nome": "Vestido Feminino Plus Size G1,G2,G3 Longo Canelado Tubinho Justo Bicolor Regata Costas Nuas Com Fenda e Botões Laterais",
+   "preco": "R$ 59,98",
+   "link": "https://s.shopee.com.br/6VQNRoEBeR",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mtduje04xjb530"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-21_1"
+}
