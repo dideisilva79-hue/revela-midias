@@ -1,0 +1,36 @@
+{
+ "numero": "1121",
+ "serie": "faxina",
+ "palavra": "FAXINA",
+ "produtos": [
+  {
+   "codigo": "1121-1",
+   "nome": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
+   "preco": "R$ 15,99",
+   "link": "https://s.shopee.com.br/3g6Dbrwy0M",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b"
+  },
+  {
+   "codigo": "1121-2",
+   "nome": "Escova Removedor de Pelos Cachorro Gatos  Multifuncional Roupas Remoção De Pó DT9461",
+   "preco": "R$ 13,99",
+   "link": "https://s.shopee.com.br/W9Bq3D4tX",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262l-mlpeajfmw5xk68"
+  },
+  {
+   "codigo": "1121-3",
+   "nome": "Escova De Limpeza 9 Em 1  Elétrica Giratória Com Cabo Alongador",
+   "preco": "R$ 68,90",
+   "link": "https://s.shopee.com.br/A00H9VhiyO",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m90cbndngwsi41"
+  },
+  {
+   "codigo": "1121-4",
+   "nome": "Escova De Ventilador Flexível Microfibra Removedor De Poeira Doméstica Limpeza Dobrável Ar Condicionado Obturador",
+   "preco": "R$ 10,88",
+   "link": "https://s.shopee.com.br/6L6ymm09TX",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwm7m9p2kljlf6"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-22_3"
+}
