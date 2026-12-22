@@ -1,0 +1,36 @@
+{
+ "numero": "1119",
+ "serie": "vestidos",
+ "palavra": "VESTIDO",
+ "produtos": [
+  {
+   "codigo": "1119-1",
+   "nome": "Vestido Feminino Ombro Só Curto Suplex com Amarração Mini Tubinho Festa Casual (MARIA)",
+   "preco": "R$ 39,90",
+   "link": "https://s.shopee.com.br/6q3FNaeBxi",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m0-mtubmq6uearm62"
+  },
+  {
+   "codigo": "1119-4",
+   "nome": "Vestido Plus Size Feminino Curto Transpassado Drapeado Decote V Elegante Festa Casual",
+   "preco": "R$ 58,43",
+   "link": "https://s.shopee.com.br/gSc2GFHOd",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mr57ejzo5csk4e"
+  },
+  {
+   "codigo": "1119-5",
+   "nome": "Vestido Feminino Longo Costa Nua Fenda Lateral Soltinho Casual Estiloso | TOP 1",
+   "preco": "R$ 69,50",
+   "link": "https://s.shopee.com.br/6VQOyyxTLo",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjugzfgklrsxf0"
+  },
+  {
+   "codigo": "1119-6",
+   "nome": "Vestido Curto Feminino Listrado Malha Fria Casual Verão 3RD SD1306",
+   "preco": "R$ 39,99",
+   "link": "https://s.shopee.com.br/5VXrn95bta",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0u6psg45c08a"
+  }
+ ],
+ "carrossel": "carrossel_2026-12-22_1"
+}
